@@ -4,7 +4,7 @@ PassKeeZ is a open-source passkey authenticator for Linux. It is used to store c
 {"db_path":"~/.passkeez/passkeez.kdbx", "lang":"english"}
 ```
 
-The database path `db_path` points to a database where all your credentials are be stored. This is by default a [Keepass Database XML (KDBX)](https://keepass.info/help/kb/kdbx_4.html) database, used by the KeePass family of password managers. You can manage your database using [KeePassXC](https://keepassxc.org/). PassKeeZ uses the same entry format as KeePassXC for storing passkeys. You are free to change the `db_path` as you like but make sure it either points to a [KDBX4](https://keepass.info/help/kb/kdbx_4.html) or [CCDB](https://github.com/r4gus/ccdb) database.
+The database path `db_path` points to a database where all your credentials are stored. This is by default a [Keepass Database XML (KDBX)](https://keepass.info/help/kb/kdbx_4.html) database, used by the KeePass family of password managers. You can manage your database using [KeePassXC](https://keepassxc.org/). PassKeeZ uses the same entry format as KeePassXC for storing passkeys. You are free to change the `db_path` as you like but make sure it either points to a [KDBX4](https://keepass.info/help/kb/kdbx_4.html) or [CCDB](https://github.com/r4gus/ccdb) database.
 
 The language `lang` defines the language of the PassKeeZ application. Supported languages are `english` and `german`.
 
