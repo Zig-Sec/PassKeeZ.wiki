@@ -6,4 +6,4 @@ PassKeeZ is an open-source passkey authenticator. It is used manage passkeys and
 
 ## Getting Started
 
-The [installation guide](https://github.com/Zig-Sec/PassKeeZ/wiki/Installing-PassKeeZ) and the [first steps section](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) of the wiki gets you started using PassKeeZ on your Linux computer.
+The [installation guide](https://github.com/Zig-Sec/PassKeeZ/wiki/Installing-PassKeeZ) and the [first steps section](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) of the wiki get you started using PassKeeZ on your Linux computer.
