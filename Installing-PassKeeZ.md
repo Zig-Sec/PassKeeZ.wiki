@@ -38,9 +38,9 @@ After following these steps please run `systemctl --user start passkeez.service`
 We also provide a script to automatically install PassKeeZ on your system. All you need to do is run the following command:
 
 ```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)" install-linux.sh "0.5.1"
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)"
 ```
-Change the version number (e.g. 0.5.1) to the version you would like to install.
+This will install the latest version on your system.
 
 If you want to reinstall PassKeeZ, you can just run the script again.
 
