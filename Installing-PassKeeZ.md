@@ -6,9 +6,20 @@ You can either choose to install PassKeeZ manually or use an installation script
 
 **After you've installed PassKeeZ it might be required that you restart your system**.
 
+### Automatic Installation
+
+We provide a script for automatically installing PassKeeZ on your system. All you need to do is run the following command:
+
+```bash
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)"
+```
+This will install the latest version on your system.
+
+If you want to reinstall PassKeeZ, you can just run the script again.
+
 ### Manual Installation
 
-1. Download the pre-built binaries for _passkeez_ and _zigenity_ from the latest release and move them to /usr/local/bin (you need to rename them as they have a post-fix attached that indicates the architecture). The _passkeez_ binary is the actual authenticator, running as a deamon in the background, and _zigenity_ is used as user-interface. If you need binaries for a different architecture, please open an issue so we can include them in future releases.
+1. Download the pre-built binaries for _passkeez_ and _zigenity_ from the latest release and move them to /usr/local/bin (you need to rename them as they have a post-fix attached that indicates the architecture). **If you have problems using the pre-build binaries, you can build the required binaries from source. All you need is a Zig compiler (version 0.14.0). We recommend using the build script.** The _passkeez_ binary is the actual authenticator, running as a deamon in the background, and _zigenity_ is used as user-interface. If you need binaries for a different architecture, please open an issue so we can include them in future releases.
 2. Create the following directory if it does not already exist `~/.local/share/systemd/user` and add the [passkeez.service](https://github.com/Zig-Sec/PassKeeZ/blob/master/script/passkeez.service) file. With this change you can run the following commands:
     - `systemctl --user enable passkeez.service`: enable PassKeeZ to start automatically
     - `systemctl --user disable passkeez.service`: disable PassKeeZ to start automatically
@@ -32,17 +43,6 @@ udevadm control --reload-rules && udevadm trigger
     - PassKeeZ currently supports `english` and `german`. If you want PassKeeZ to support a different language, please open an issue or consider opening a pull-request.
 
 After following these steps please run `systemctl --user start passkeez.service` and `systemctl --user enable passkeez.service`, to enable and start PassKeeZ. You're now ready to create your first passkey! Visit the [First Steps wiki page](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) to learn more about how to use PassKeeZ.
-
-### Automatic Installation
-
-We also provide a script to automatically install PassKeeZ on your system. All you need to do is run the following command:
-
-```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)"
-```
-This will install the latest version on your system.
-
-If you want to reinstall PassKeeZ, you can just run the script again.
 
 ### Uninstalling PassKeeZ
 
