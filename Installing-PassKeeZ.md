@@ -15,6 +15,11 @@ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/re
 ```
 This will install the latest version on your system.
 
+To install the current master run:
+```bash
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)" install-linux.sh master
+```
+
 If you want to reinstall PassKeeZ, you can just run the script again.
 
 ### Manual Installation
