@@ -49,6 +49,10 @@ udevadm control --reload-rules && udevadm trigger
 
 After following these steps please run `systemctl --user start passkeez.service` and `systemctl --user enable passkeez.service`, to enable and start PassKeeZ. You're now ready to create your first passkey! Visit the [First Steps wiki page](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) to learn more about how to use PassKeeZ.
 
+### Package Manager
+
+- [Arch User Repository (AUR)](https://aur.archlinux.org/packages/passkeez) - _maintained by third party_
+
 ### Uninstalling PassKeeZ
 
 To uninstall PassKeeZ run:
