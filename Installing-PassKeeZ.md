@@ -17,7 +17,7 @@ This will install the latest version on your system.
 
 To install the current master run:
 ```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)" install-linux.sh master
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)" install-linux.sh --vpasskeez master
 ```
 
 If you want to reinstall PassKeeZ, you can just run the script again.
@@ -51,4 +51,7 @@ After following these steps please run `systemctl --user start passkeez.service`
 
 ### Uninstalling PassKeeZ
 
-Comming soon...
+To uninstall PassKeeZ run:
+```bash
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/refs/heads/master/script/install-linux.sh)" install-linux.sh --uninstall
+```
