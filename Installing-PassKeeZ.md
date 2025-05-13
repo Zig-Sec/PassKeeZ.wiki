@@ -22,6 +22,10 @@ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/Zig-Sec/PassKeeZ/re
 
 If you want to reinstall PassKeeZ, you can just run the script again.
 
+### Package Manager
+
+- [Arch User Repository (AUR)](https://aur.archlinux.org/packages/passkeez) - _maintained by the community_
+
 ### Manual Installation
 
 1. Download the pre-built binaries for _passkeez_ and _zigenity_ from the latest release and move them to /usr/local/bin (you need to rename them as they have a post-fix attached that indicates the architecture). **If you have problems using the pre-build binaries, you can build the required binaries from source. All you need is a Zig compiler (version 0.14.0). We recommend using the installer script.** The _passkeez_ binary is the actual authenticator, running as a deamon in the background, and _zigenity_ is used as user-interface. If you need binaries for a different architecture, please open an issue so we can include them in future releases.
@@ -48,10 +52,6 @@ udevadm control --reload-rules && udevadm trigger
     - PassKeeZ currently supports `english` and `german`. If you want PassKeeZ to support a different language, please open an issue or consider opening a pull-request.
 
 After following these steps please run `systemctl --user start passkeez.service` and `systemctl --user enable passkeez.service`, to enable and start PassKeeZ. You're now ready to create your first passkey! Visit the [First Steps wiki page](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) to learn more about how to use PassKeeZ.
-
-### Package Manager
-
-- [Arch User Repository (AUR)](https://aur.archlinux.org/packages/passkeez) - _maintained by the community_
 
 ### Uninstalling PassKeeZ
 
