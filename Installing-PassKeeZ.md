@@ -51,7 +51,7 @@ After following these steps please run `systemctl --user start passkeez.service`
 
 ### Package Manager
 
-- [Arch User Repository (AUR)](https://aur.archlinux.org/packages/passkeez) - _maintained by third party_
+- [Arch User Repository (AUR)](https://aur.archlinux.org/packages/passkeez) - _maintained by the community_
 
 ### Uninstalling PassKeeZ
 
