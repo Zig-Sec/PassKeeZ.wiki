@@ -4,7 +4,7 @@ Welcome to the PassKeeZ wiki!
 
 PassKeeZ is an open-source passkey authenticator. It is used manage passkeys and create assertions (digital signatures) for authentication on the web. PassKeeZ stores all data in an encrypted database format.
 
-**When using KDBX:** We currently advise to regularly create backups of your database and always use the latest version of PassKeeZ.
+We advise to **regularly create backups of your database** and always use the latest version of PassKeeZ.
 
 ## Getting Started
 
