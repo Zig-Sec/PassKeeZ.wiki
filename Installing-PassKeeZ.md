@@ -51,7 +51,7 @@ udevadm control --reload-rules && udevadm trigger
 > For more information about why we need a system group see https://github.com/Zig-Sec/PassKeeZ/issues/21
 
 4. Create the `~/.passkeez` folder if it does not exist and add a `config.json` file with the following content: `{"db_path":"~/.passkeez/passkeez.kdbx", "lang":"english"}`.
-    - PassKeeZ supports the KDBX (KeePassXC, KeePass, ...) version 4 and Cbor Credential Database format. To use KDBX specify a path to a file with the ending `.kdbx` and for CCDB to a file with the ending `.ccdb`. __It is not required that the file exists! In that case, a new database will be created the next time PassKeeZ wants to access the database.__
+    - PassKeeZ supports the KDBX (KeePassXC, KeePass, ...) version 4 formt. To use KDBX specify a path to a file with the ending `.kdbx`. __It is not required that the file exists! In that case, a new database will be created the next time PassKeeZ wants to access the database.__
     - PassKeeZ currently supports `english` and `german`. If you want PassKeeZ to support a different language, please open an issue or consider opening a pull-request.
 
 After following these steps please run `systemctl --user start passkeez.service` and `systemctl --user enable passkeez.service`, to enable and start PassKeeZ. You're now ready to create your first passkey! Visit the [First Steps wiki page](https://github.com/Zig-Sec/PassKeeZ/wiki/First-Steps) to learn more about how to use PassKeeZ.
