@@ -35,10 +35,10 @@ If you want to reinstall PassKeeZ, you can just run the script again.
     - `systemctl --user start passkeez.service`: start PassKeeZ in the background
     - `systemctl --user stop passkeez.service`: stop PassKeeZ
     - `systemctl --user status passkeez.service`: get the status of the PassKeeZ process
-3. Add yourself to the `fido` group and enable the `uhid` module:
+3. Add yourself to the (system) `fido` group and enable the `uhid` module:
 ```bash
-# Create a new group called fido
-getent group fido || (groupadd fido && usermod -a -G fido $SUDO_USER)
+# Create a new (system) group called fido
+getent group fido || (groupadd -r fido && usermod -a -G fido $SUDO_USER)
 
 # Add uhid to the list of modules to load during boot
 echo "uhid" > /etc/modules-load.d/fido.conf
@@ -47,6 +47,9 @@ echo "uhid" > /etc/modules-load.d/fido.conf
 echo 'KERNEL=="uhid", GROUP="fido", MODE="0660"' > /etc/udev/rules.d/90-uinput.rules
 udevadm control --reload-rules && udevadm trigger
 ```
+
+> For more information about why we need a system group see https://github.com/Zig-Sec/PassKeeZ/issues/21
+
 4. Create the `~/.passkeez` folder if it does not exist and add a `config.json` file with the following content: `{"db_path":"~/.passkeez/passkeez.kdbx", "lang":"english"}`.
     - PassKeeZ supports the KDBX (KeePassXC, KeePass, ...) version 4 and Cbor Credential Database format. To use KDBX specify a path to a file with the ending `.kdbx` and for CCDB to a file with the ending `.ccdb`. __It is not required that the file exists! In that case, a new database will be created the next time PassKeeZ wants to access the database.__
     - PassKeeZ currently supports `english` and `german`. If you want PassKeeZ to support a different language, please open an issue or consider opening a pull-request.
